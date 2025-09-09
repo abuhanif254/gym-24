@@ -1,0 +1,154 @@
+/* common style  */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html, body{
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    
+}
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+/* header style  */
+header{
+    position: fixed;
+    width: 100%;
+    padding: 20px 0;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+
+}
+nav{
+    max-width: 1440px;
+    margin: 0 auto;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+
+
+}
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo img{
+    width: auto;
+
+}
+.nav-toggle{
+  
+    flex-direction: column;
+    display: none;
+    gap: 6px;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 1001;
+
+}
+.nav-toggle span{
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+
+}
+.nav-links li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+.nav-links li a:hover{
+    color: #faff00;
+
+}
+/* hero section style  */
+.hero{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url("../images/images/gym-banner.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+.hero-content{
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+    /* padding: 0 50px; */
+    color: white;
+
+}
+.hero-content h1{
+    font-size: 64px;
+    margin-bottom: 20px;
+    width: 600px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgb(221, 12, 12);
+
+}
+.cta-button{
+    padding: 15px 30px;
+    font-size: 18px;
+    color: black;
+    cursor: pointer;
+    background-color: #faff00;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+@media (max-width: 768px){
+    nav{
+        padding: 0 20px;
+    
+    }
+    .nav-toggle{
+        display: flex;
+    }
+    .nav-links{
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: black;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        transition: right 0.3s ease;
+    }
+    .nav-links.active{
+    right: 0;
+}
+.nav-links a {
+    font-size: 20px;
+
+}
+.nav-toggle.active span:nth-child(1){
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.nav-toggle.active span:nth-child(2){
+    transform: rotate(45deg) translate(5px, 5px);
+
+}
+}.nav-toggle.active span:nth-child(3){
+    transform: rotate(-45deg) translate(5px, -5px);
+
+}
